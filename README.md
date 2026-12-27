@@ -32,4 +32,6 @@ Building full-stack applications, exploring AI and developing automation workflo
 
 Open to collaboration and new opportunities.
 
-[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:YOUR_EMAIL) · [Portfolio](https://YOUR_PORTFOLIO)
+[LinkedIn](https://www.linkedin.com/in/pintu-nath/) · [Instagram](https://www.instagram.com/mr_pintu._432/) · [Facebook](https://www.facebook.com/pintunath4234/)
+
+[Growthify Digital](https://growthifydigital.online/)
